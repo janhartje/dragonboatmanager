@@ -80,6 +80,15 @@
     "changelog": "Versionshistorie",
     "changelogData": [
         {
+            "version": "3.10.0",
+            "date": "Dezember 2026",
+            "features": [
+                "Login-Seite: Neue Nutzer sehen jetzt einen Hinweis, dass der erste Login automatisch ein Konto anlegt und danach das Team erstellt wird."
+            ],
+            "technical": [],
+            "bugfixes": []
+        },
+        {
             "version": "3.9.2",
             "date": "Januar 2026",
             "features": [],
