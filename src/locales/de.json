@@ -5,7 +5,8 @@
         "emailNotReceived": "Nicht erhalten? Schau auch im Spam-Ordner nach.",
         "emailPlaceholderLogin": "deine@email.de",
         "emailSentBody": "Wir haben dir einen Login-Link gesendet. Klicke auf den Link in der E-Mail, um dich anzumelden.",
-        "loginSubtitle": "Bitte melde dich an, um fortzufahren.",
+        "heading": "Anmelden oder loslegen",
+        "newHereHint": "Neu hier? Mit deinem ersten Login legst du automatisch dein Konto an. Danach erstellst du dein Team.",
         "noPasswordNeeded": "kein Passwort nötig!",
         "orDivider": "oder",
         "signInEmail": "Mit E-Mail anmelden",
@@ -20,8 +21,7 @@
             "linkValidated": "Link validiert",
             "redirectError": "Der Redirect konnte nicht sicher ausgeführt werden. Bitte versuche es erneut oder kopiere den Link manuell.",
             "title": "Verifiziere deinen Login"
-        },
-        "welcomeBack": "Willkommen zurück"
+        }
     },
     "accessDenied": "Zutritt verweigert",
     "accountLinked": "Account verknüpft",

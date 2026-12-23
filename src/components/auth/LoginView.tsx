@@ -88,11 +88,10 @@ const LoginView: React.FC = () => {
                 <DragonLogo className="w-12 h-12" />
               </div>
               <h1 className="text-2xl font-bold text-slate-800 dark:text-white mb-2">
-                {t('welcomeBack') || 'Willkommen zurück'}
-                <span className="text-slate-400 font-normal"> — {t('noPasswordNeeded')}</span>
+                {t('heading')}
               </h1>
               <p className="text-slate-600 dark:text-slate-400">
-                {t('loginSubtitle') || 'Bitte melden Sie sich an, um fortzufahren.'}
+                {t('newHereHint')}
               </p>
             </div>
 
