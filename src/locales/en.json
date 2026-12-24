@@ -84,9 +84,12 @@
             "date": "December 2026",
             "features": [],
             "technical": [
-                "Dependencies updated: Next.js 16.5.3 (security updates), Prisma 7.10.1, React 19.3.1 with matching types, zod, next-intl, resend, postcss, Jest, Tailwind CSS and further packages within their existing version ranges."
+                "Dependencies updated: Next.js 16.5.3 (security updates), Prisma 7.10.1, React 19.3.1 with matching types, zod, next-intl, resend, postcss, Jest, Tailwind CSS and further packages within their existing version ranges.",
+                "Security-relevant transitive dependencies updated in the lockfile (including body-parser, proxy-addr, shell-quote, path-to-regexp, ws, rollup, cross-spawn, browserslist). Critical and high npm audit findings drop from 5/32 to 2/18; the remaining findings need major updates or auth changes."
             ],
-            "bugfixes": []
+            "bugfixes": [
+                "The SSR tests of the profile hook now run in a Node test environment and pass again."
+            ]
         },
         {
             "version": "3.10.0",
