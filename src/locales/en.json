@@ -5,7 +5,8 @@
         "emailNotReceived": "Didn't receive it? Check your spam folder.",
         "emailPlaceholderLogin": "your@email.com",
         "emailSentBody": "We sent you a login link. Click the link in the email to sign in.",
-        "loginSubtitle": "Please sign in to continue.",
+        "heading": "Sign in or get started",
+        "newHereHint": "New here? Your first sign-in creates your account automatically. Then you create your team.",
         "noPasswordNeeded": "no password needed!",
         "orDivider": "or",
         "signInEmail": "Sign in with Email",
@@ -20,8 +21,7 @@
             "linkValidated": "Link validated",
             "redirectError": "The redirect could not be executed safely. Please try again or copy the link manually.",
             "title": "Verify your login"
-        },
-        "welcomeBack": "Welcome back"
+        }
     },
     "accessDenied": "Access Denied",
     "accountLinked": "Account linked",
@@ -79,6 +79,15 @@
     "changeBoatSizeConfirm": "Are you sure you want to change the boat size? The current lineup will be cleared.",
     "changelog": "Changelog",
     "changelogData": [
+        {
+            "version": "3.10.0",
+            "date": "December 2026",
+            "features": [
+                "Login page: new users now see a note that the first sign-in creates an account automatically and that they create their team afterwards."
+            ],
+            "technical": [],
+            "bugfixes": []
+        },
         {
             "version": "3.9.2",
             "date": "January 2026",
