@@ -376,7 +376,7 @@ const TeamView: React.FC = () => {
         if (parts.length === 3) dateStr = `${parts[2]}-${parts[1]}-${parts[0]}`;
       }
 
-      // Excel often returns 5-digit number for dates. We might need a helper if we want to be robust,
+      // Excel often returns 5-digit number for dates. We might need a helper if we want to be fault-tolerant,
       // but for now relying on string input or standard ISO.
       // If it's a number (Excel serial date), we skip simplistic conversion here to save space, 
       // assuming user provides string or basic format.

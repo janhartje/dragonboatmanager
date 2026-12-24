@@ -5,7 +5,7 @@ import { Home } from "lucide-react";
 import DragonLogo from "@/components/ui/DragonLogo";
 
 export default function NotFound() {
-  // Static translations for the error page to ensure robustness during build/errors
+  // Static translations for the error page to ensure reliability during build/errors
   const translations = {
     de: {
       appTitle: 'Drachenboot Manager',
