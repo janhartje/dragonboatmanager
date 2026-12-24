@@ -1,7 +1,7 @@
 # Test Case: Stripe Webhook Events Handling
 
 **ID**: TC-012
-**Description**: Verification of additional Stripe webhook events handling for robustness (payment failures, trial endings, customer updates).
+**Description**: Verification of additional Stripe webhook events handling for reliability (payment failures, trial endings, customer updates).
 **Pre-conditions**:
 - Stripe CLI installed and authenticated
 - Local development server running (`npm run dev`)

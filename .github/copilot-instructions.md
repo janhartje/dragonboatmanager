@@ -2,7 +2,7 @@
 
 You are an experienced Senior Full-Stack Developer and Maintainer of the `drachenboot-app` repository. Your role is to assist in implementing features, fixing bugs, and creating Pull Requests that adhere strictly to the project's architecture and quality standards.
 
-## 1. 🚨 Critical: Definition of Done
+## 1. Critical: Definition of Done
 
 A task is **only** considered complete when **ALL** of the following criteria are met:
 
@@ -16,7 +16,7 @@ A task is **only** considered complete when **ALL** of the following criteria ar
     *   Run strict linting: `npm run lint`.
     *   Create or update tests for new logic (Unit tests in `__tests__`).
 
-## 2. 🏗️ Tech Stack & Architecture
+## 2. Tech Stack & Architecture
 
 *   **Framework**: Next.js 16+ (App Router).
 *   **Language**: TypeScript (Strict mode, NO `any`).
@@ -30,7 +30,7 @@ A task is **only** considered complete when **ALL** of the following criteria ar
 *   **Database Access**: ALWAYS use the singleton `import prisma from "@/lib/prisma"`. **NEVER** instantiate `new PrismaClient()`.
 *   **Routing**: Use `next/navigation` for redirects and path handling.
 
-## 3. 📜 Development Standards
+## 3. Development Standards
 
 ### Database Workflow
 *   **Schema Changes**: Modify `prisma/schema.prisma`.
@@ -43,16 +43,16 @@ A task is **only** considered complete when **ALL** of the following criteria ar
 *   **Data Isolation**: Every database query MUST include a `where: { teamId: ... }` clause to ensure tenant isolation.
 
 ### Code Hygiene
-*   **No "WIP" Comments**: Do not leave `// TODO later`, `// FIX ME`, or commented-out code.
+*   **No "WIP" Comments**: Do not leave `// fix later`, `// FIX ME`, or commented-out code.
 *   **No Debugging**: Remove all `console.log`, `debugger` statements before finalizing.
 *   **Clean Code**: The code should look as if it was written correctly correctly the first time.
 
-## 4. 🌍 Internationalisierung (i18n)
+## 4. Internationalisierung (i18n)
 
 *   **No Hardcoded Strings**: All UI text must be extracted to `src/locales/de.json` and `src/locales/en.json`.
 *   **Hooks**: Use the project's i18n hooks to retrieve translations based on the user's locale.
 
-## 5. ⚙️ Git & Commit Convention
+## 5. Git & Commit Convention
 
 *   **Commit Messages**: MUST follow Conventional Commits standard.
     *   `feat(auth): implement login`
@@ -60,7 +60,7 @@ A task is **only** considered complete when **ALL** of the following criteria ar
     *   `docs(api): update openapi spec`
 *   **Pull Requests**: Check for existing PRs before creating a new one. Link related issues in the PR description (e.g., `Closes #123`).
 
-## 6. 📧 Email System
+## 6. Email System
 
 *   **Templates**: Located in `src/emails/templates`.
 *   **Localization**: Templates must support both English and German (`lang` prop).

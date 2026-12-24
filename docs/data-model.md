@@ -251,7 +251,7 @@ Ein Training oder eine Regatta mit Datum und Teilnehmerliste.
 | `date` | datetime | Datum und Uhrzeit |
 | `type` | string | Typ: `"training"` oder `"regatta"` |
 | `boatSize` | string | Bootsgröße: `"standard"` (20) oder `"small"` (10) |
-| `canisterCount` | int | Anzahl der Kanister-Platzhalter |
+| `canisterCount` | int | Anzahl der Kanister-Ersatzobjekte |
 | `comment` | string? | Optionaler Kommentar / Notiz |
 | `createdAt` | datetime | Erstellungszeitpunkt |
 | `updatedAt` | datetime | Letztes Update |
@@ -289,7 +289,7 @@ Speichert die Bootsbesetzung für ein Event (welcher Paddler sitzt auf welchem P
 | `eventId` | string | Event-Referenz (FK zu Event) |
 | `seatId` | string | Platz-ID (z.B. `'row-1-left'`, `'drummer'`, `'steer'`) |
 | `paddlerId` | string? | Paddler-Referenz (FK zu Paddler, optional) |
-| `isCanister` | boolean | Ist dies ein Kanister-Platzhalter? |
+| `isCanister` | boolean | Ist dies ein Kanister-Ersatzobjekt? |
 
 **Constraints:**
 - Unique Constraint auf `(eventId, seatId)` - Ein Platz kann nur einem Paddler zugewiesen werden
@@ -327,7 +327,7 @@ Paddler haben ein `isGuest` Flag:
 
 ### Kanister
 
-Kanister sind Platzhalter mit einem Standardgewicht von 25kg. Sie werden in `Assignment` durch `isCanister = true` markiert und haben keinen verknüpften `paddlerId`.
+Kanister sind Ersatzobjekte mit einem Standardgewicht von 25kg. Sie werden in `Assignment` durch `isCanister = true` markiert und haben keinen verknüpften `paddlerId`.
 
 ## Datenbank-Migrationen
 

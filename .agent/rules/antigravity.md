@@ -2,7 +2,7 @@
 description: Cursor-Regeln optimiert für Antigravity - Definition of Done und Qualitätsstandards
 ---
 
-# 🚨 DEFINITION OF DONE (PFLICHT)
+# DEFINITION OF DONE (PFLICHT)
 Task ist ERST abgeschlossen bei:
 1. **Changelog**: Eintrag in `src/locales/de.json` + `src/locales/en.json` (`changelogData`)
 2. **README.md**: Bei Features/API-Changes aktualisiert
@@ -12,18 +12,18 @@ Task ist ERST abgeschlossen bei:
 
 ---
 
-## 🔍 Kontext-Analyse
+## Kontext-Analyse
 * **package.json**: Next.js 16+, React 19, Tailwind v4, Prisma v7
 * **Struktur**: `src/app/actions` (Server Actions) vs `src/app/api` (Webhooks/REST)
 
-## 🏗️ Architektur
+## Architektur
 * **Server Actions**: Mutationen/Interaktionen → `src/app/actions/`
 * **API-Routes**: Nur Webhooks/Cron/REST → `src/app/api/`
 * **DB**: Singleton `import prisma from "@/lib/prisma"` - NIEMALS `new PrismaClient()`
 * **UI**: Shadcn UI + Tailwind v4, `cn()` utility
 * **TypeScript**: Strict, keine `any`
 
-## 📜 Standards
+## Standards
 
 ### Datenbank
 * **NIEMALS** `prisma db push`
@@ -37,13 +37,13 @@ Task ist ERST abgeschlossen bei:
 * Templates in `src/emails/templates`, zweisprachig, EmailQueue-Logging
 
 ### Code-Hygiene
-* **KEINE**: `// TODO`, `console.log`, `debugger`, Work-in-Progress Kommentare
+* **KEINE**: Aufgabenmarker-Kommentare, `console.log`, `debugger`, Work-in-Progress Kommentare
 * **KEINE Temporary Fixes**: Keine Commits mit "temporary fix", "workaround", "hack" Kommentaren. Probleme vollständig lösen vor dem Commit.
 
-## ⚙️ Git
+## Git
 * **Commits**: Conventional (`feat(auth): ...`, `fix(ui): ...`)
 * **PRs**: Vor Push prüfen/erstellen
 * **Issues**: Im PR verlinken (`Closes #123`)
 
-## 🌍 i18n
+## i18n
 * **Keine Hardcoded Strings** → `src/locales/{de,en}.json`

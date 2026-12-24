@@ -2,11 +2,11 @@
 
 ![App Icon](/public/icons/logo-192.png)
 
-## 📖 Über das Projekt
+## Über das Projekt
 
 Der **Drachenboot Manager** ist eine Progressive Web App (PWA) zur Verwaltung von Drachenboot-Teams. Sie ermöglicht Trainern und Teamkapitänen die effiziente Planung von Trainings und Regatten sowie die optimale Besetzung des Bootes unter Berücksichtigung von Gewichtsverteilung und individuellen Fähigkeiten.
 
-### ✨ Features
+### Features
 
 *   **Multi-Team Management**: Verwalten mehrerer Teams mit einfachem Wechsel zwischen Teams.
 *   **User Accounts**: Benutzer-Authentifizierung (Login) und Verknüpfung von Paddlern mit Benutzerkonten.
@@ -24,13 +24,13 @@ Der **Drachenboot Manager** ist eine Progressive Web App (PWA) zur Verwaltung vo
 *   **PRO Features**: Unbegrenzte Mitglieder, iCal-Integration, PDF/Bild-Export ohne Wasserzeichen, erweiterte Branding-Optionen und **MCP Server API** für AI-Integration (z.B. Claude Desktop).
 *   **Admin Dashboard**: Umfassende Statistiken zu Nutzern, Teams und Events inkl. Wachstumscharts und System-Metriken (nur für Administratoren).
 
-### 🔒 Rollen & Berechtigungen
+### Rollen & Berechtigungen
 
 *   **Captain**: Voller Zugriff auf das eigene Team. Kann Teams erstellen (wird automatisch Captain), Einstellungen ändern, Mitglieder verwalten und Termine planen. Alle schreibenden API-Endpunkte für Team-Ressourcen sind geschützt.
 *   **Paddler**: Eingeschränkter Zugriff. Kann nur das eigene Profil (Gewicht, Seite, Skills) bearbeiten und Zu/Absagen für Termine geben. Beim Bearbeiten des Profils bleiben vom Captain zugewiesene Spezialrollen (z.B. Schlag) erhalten. Kein Zugriff auf Teameinstellungen. Schreibzugriffe auf fremde Daten werden blockiert.
 *   **Admin**: Zugriff auf das `/admin/dashboard`. Wird über die `ADMIN_EMAILS` Umgebungsvariable gesteuert.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 *   **Framework**: [Next.js 16](https://nextjs.org/) (App Router, Server Actions)
 *   **Runtime**: [Node.js 24+](https://nodejs.org/)
@@ -46,7 +46,7 @@ Der **Drachenboot Manager** ist eine Progressive Web App (PWA) zur Verwaltung vo
 *   **Email**: [Resend](https://resend.com/) & [React Email](https://react.email/)
 *   **SEO**: [IndexNow](https://www.indexnow.org/) (Search Engine Notification Protocol)
 
-## 🏗 Gesamtarchitektur
+## Gesamtarchitektur
 
 Das folgende Diagramm zeigt den Top-Down-Aufbau des Systems, von der Benutzerinteraktion über die fachlichen und technischen Fähigkeiten bis hin zur Datenhaltung.
 
@@ -145,7 +145,7 @@ flowchart TD
     class DB_Dummy invisible;
 ```
 
-## 📂 Projektstruktur
+## Projektstruktur
 
 ```
 src/
@@ -166,7 +166,7 @@ prisma/
 └── schema.prisma        # Prisma Schema (Datenmodell)
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Voraussetzungen
 
@@ -281,7 +281,7 @@ Wir erstellen automatisch Docker Images bei jedem Push auf den `main`-Branch und
 
 5.  App öffnen: [http://localhost:3000](http://localhost:3000)
 
-## 📱 PWA Installation
+## PWA Installation
 
 Die App kann als Progressive Web App (PWA) installiert werden:
 
@@ -297,7 +297,7 @@ Die App kann als Progressive Web App (PWA) installiert werden:
 - Offline-Funktionalität
 - Native App-Erfahrung ohne App Store
 
-## 🧪 Testing
+## Testing
 
 Das Projekt verwendet **Jest** und **React Testing Library** für Unit- und Integrationstests.
 
@@ -329,7 +329,7 @@ To use the Test User in a **production** environment (e.g. `npm run start`), you
 ENABLE_TEST_USER="true"
 ```
 
-## 📚 Dokumentation
+## Dokumentation
 
 Die vollständige Dokumentation findest du im **[docs/ Ordner](docs/README.md)**.
 
@@ -339,7 +339,7 @@ Die vollständige Dokumentation findest du im **[docs/ Ordner](docs/README.md)**
 *   **[MCP Server Guide](docs/mcp-guide.md)** - Anleitung zur Anbindung an KI-Modelle.
 *   **[Testfall-Katalog](docs/test_cases/README.md)** - Übersicht über alle funktionalen Testfälle.
 
-## 👨‍💻 Development Guidelines
+## Development Guidelines
 
 ### Localization
 Wir nutzen **next-intl** für die Internationalisierung. 
@@ -547,19 +547,19 @@ Der **Model Context Protocol (MCP) Server** ermöglicht es AI-Assistenten wie Cl
 
 **Ausführliche Dokumentation**: [docs/mcp-guide.md](docs/mcp-guide.md)
 
-## 🧠 Key Concepts
+## Key Concepts
 
 *   **Team**: Eine Gruppe mit eigenem Kader und Terminkalender. Mehrere Teams können parallel verwaltet werden.
 *   **Paddler**: Ein Teammitglied mit Eigenschaften wie Gewicht und bevorzugter Seite.
 *   **Event**: Ein Training oder eine Regatta mit einer Liste von `attendance` (Zu/Absagen).
 *   **Assignment**: Die Zuordnung eines Paddlers zu einem Sitzplatz (`row-1-left`, `drummer`, etc.) für ein spezifisches Event.
-*   **Canister**: Ein Platzhalter-Objekt (25kg), das wie ein Paddler behandelt wird, um Lücken zu füllen oder Gewicht auszugleichen.
+*   **Canister**: Ein Ersatzobjekt (25kg), das wie ein Paddler behandelt wird, um Lücken zu füllen oder Gewicht auszugleichen.
 
-## 🤝 Contributing
+## Contributing
 
 Verbesserungsvorschläge und Pull Requests sind willkommen! Bitte achte auf sauberen Code und aktualisiere Tests/Doku bei Änderungen.
 
-## 📄 License
+## License
 
 **Proprietary / All Rights Reserved**
 
