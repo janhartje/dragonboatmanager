@@ -80,6 +80,15 @@
     "changelog": "Versionshistorie",
     "changelogData": [
         {
+            "version": "3.10.1",
+            "date": "Dezember 2026",
+            "features": [],
+            "technical": [
+                "Abhängigkeiten aktualisiert: Next.js 16.5.3 (Sicherheitsupdates), Prisma 7.10.1, React 19.3.1 mit passenden Typen, zod, next-intl, resend, postcss, Jest, Tailwind CSS und weitere Pakete im bestehenden Versionsbereich."
+            ],
+            "bugfixes": []
+        },
+        {
             "version": "3.10.0",
             "date": "Dezember 2026",
             "features": [
