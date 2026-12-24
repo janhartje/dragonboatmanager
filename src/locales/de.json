@@ -84,7 +84,7 @@
             "date": "Dezember 2026",
             "features": [],
             "technical": [
-                "Abhängigkeiten aktualisiert: Next.js 16.5.3 (Sicherheitsupdates), Prisma 7.10.1, React 19.3.1 mit passenden Typen, zod, next-intl, resend, postcss, Jest, Tailwind CSS und weitere Pakete im bestehenden Versionsbereich.",
+                "Abhängigkeiten aktualisiert: Next.js 16.5.3 (Sicherheitsupdates), Prisma 7.10.1, React 19.3.1 mit passenden Typen, zod, next-intl, resend, postcss, Jest, Tailwind CSS und weitere Pakete im bestehenden Versionsbereich. Stripe-Clientpakete, Stripe-SDK und commitlint auf aktuelle Minor-/Patch-Stände.",
                 "Sicherheitsrelevante Unterabhängigkeiten im Lockfile aktualisiert (u. a. body-parser, proxy-addr, shell-quote, path-to-regexp, ws, rollup, cross-spawn, browserslist). next-auth auf 5.0.0-beta.32 (mit @auth/core 0.41.3) angehoben, ohne Änderung an Auth-Code. Kritische und hohe Befunde im npm audit sinken von 5/32 auf 0/18; die hohen Rest-Befunde brauchen Major-Updates."
             ],
             "bugfixes": [
