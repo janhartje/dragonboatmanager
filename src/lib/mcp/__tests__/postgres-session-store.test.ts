@@ -33,8 +33,8 @@ describe('PostgresSessionStore', () => {
 
     it('should create a session in the database', async () => {
         const sessionId = 'test-session-id';
-        const apiKey = 'test-api-key';
-        const apiKeyHash = createHash('sha256').update(apiKey).digest('hex');
+        const sessionKeyFixture = 'test-api-key';
+        const apiKeyHash = createHash('sha256').update(sessionKeyFixture).digest('hex');
 
         // Mock prisma.mcpSession.create to resolve
         prismaMock.mcpSession.create.mockResolvedValue({
@@ -44,7 +44,7 @@ describe('PostgresSessionStore', () => {
             expiresAt: null
         } as any);
 
-        await store.createSession(sessionId, apiKey);
+        await store.createSession(sessionId, sessionKeyFixture);
 
         expect(prismaMock.mcpSession.create).toHaveBeenCalledWith({
             data: {

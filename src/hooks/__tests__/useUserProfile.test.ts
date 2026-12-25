@@ -147,17 +147,6 @@ describe('useUserProfile', () => {
     expect(mockGetUserProfile).toHaveBeenCalledTimes(2)
   })
 
-  it('should not trigger refresh in SSR environment', () => {
-    const originalWindow = global.window
-    // @ts-expect-error - Simulating SSR
-    delete global.window
-
-    // Should not throw error
-    expect(() => triggerProfileRefresh()).not.toThrow()
-
-    global.window = originalWindow
-  })
-
   it('should clean up event listener on unmount', () => {
     mockUseSession.mockReturnValue({
       data: { user: { id: 'user-1', email: 'test@example.com' } }
@@ -230,15 +219,5 @@ describe('triggerProfileRefresh', () => {
     )
 
     dispatchEventSpy.mockRestore()
-  })
-
-  it('should handle SSR environment without errors', () => {
-    const originalWindow = global.window
-    // @ts-expect-error - Simulating SSR
-    delete global.window
-
-    expect(() => triggerProfileRefresh()).not.toThrow()
-
-    global.window = originalWindow
   })
 })

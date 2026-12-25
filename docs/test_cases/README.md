@@ -1,8 +1,8 @@
-# 🧪 Testfall Dokumentation
+# Testfall Dokumentation
 
 Diese Übersicht listet alle definierten manuellen und funktionalen Testfälle auf, die für die Qualitätssicherung des Drachenboot Managers verwendet werden.
 
-## 📋 Liste der Testfälle
+## Liste der Testfälle
 
 1.  **[001: Login & Dashboard](001-login-dashboard.md)** - Grundlegende Authentifizierung und Ansicht.
 2.  **[002: Team erstellen](002-create-team.md)** - Workflow zur Neuanlage eines Teams.

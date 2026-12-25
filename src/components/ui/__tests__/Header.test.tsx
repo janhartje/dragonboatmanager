@@ -58,7 +58,7 @@ describe('Header', () => {
     // Actually, let's find by the icon or class if needed, but usually role button is good.
     // Since there are multiple buttons (theme, lang), we need to be specific.
     // The help button is the first one if showHelp is true.
-    // Let's use a more robust way: checking for the Info icon or just clicking the first button.
+    // Let's use a more reliable way: checking for the Info icon or just clicking the first button.
     // Better: Header implementation uses Lucide icons.
     
     // Let's just click all buttons and see if onHelp is called, or find by index.
